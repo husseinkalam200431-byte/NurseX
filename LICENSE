@@ -1,21 +1,16 @@
-MIT License
+NurseX — Proprietary Software Licence
 
-Copyright (c) 2026 husseinkalam200431-byte
+Copyright (c) 2026 NurseX. All rights reserved.
+Owner: the founder of NurseX (insert the owner's full legal name or company name here).
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This source code, its database design, text, translations and all related materials are the exclusive
+property of the owner. They are confidential and are NOT open source.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+No permission is granted to any person to use, copy, modify, merge, publish, distribute, sublicense,
+host, sell or create derivative works of this software, in whole or in part, without the prior written
+permission of the owner. Contractors and service providers who work on the project do so as service
+providers; all work they produce for the project belongs to the owner.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Third-party libraries used by the project remain under their own licences (see package.json).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

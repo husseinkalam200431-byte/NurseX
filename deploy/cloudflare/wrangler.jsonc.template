@@ -1,0 +1,12 @@
+// TEMPLATE — not active. Copied to the project root as wrangler.jsonc in the Cloudflare setup stage
+// (see docs/CLOUDFLARE_DEMO.md). Values below follow the OpenNext-for-Cloudflare documentation and must be
+// re-checked against the versions that get installed.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nursex-demo",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-04-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "observability": { "enabled": true }
+}
